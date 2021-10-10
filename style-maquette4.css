@@ -12,7 +12,7 @@ html {
 }
 
 body {
-    background-color: #f6edf6;
+    background-color: #eadcde;
     margin: 0;
     height: 100%;
 }
@@ -221,7 +221,7 @@ h2.home{
 	padding-right: 5px;
 	text-align: right;
     font-size: 11px;
-    background-color: #f6edf6;
+    background-color: #eadcde;
 }
 
 .vertical{
@@ -300,10 +300,10 @@ p.pagecenter{
 
 div#cabinet
 {
-	background-image:url(./images/cabinet.png);
+	/*background-image:url(./images/cabinet.png);
 	background-size:cover;
 	background-position: top 175px left 0px;
-	background-repeat: no-repeat;
+	background-repeat: no-repeat;*/
 	/*background-position: bottom 0px right 0px;
 	background-repeat:no-repeat;*/
 }
