@@ -133,7 +133,7 @@ body {
     .blochome-title
 {
     /*border: solid 1px black;*/
-    height:150px;
+    height:110px;
 }
 .blochome-vocal
 {
@@ -346,7 +346,7 @@ div#cabinet
     .blochome-title
     {
         /*border: solid 1px black;*/
-        height:123px;
+        height:90px;
     }
 }
 @media screen and (max-width:530px) {
