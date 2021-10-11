@@ -281,6 +281,15 @@ font-size: 11px;
 	padding:10px;
 	text-align: right;
 }
+.holder {   
+    width: auto;
+    display: inline-block;    
+  }
+  
+  .holder img {
+    width: 100%; /* Will shrink image to 30% of its original width */
+    height: auto;    
+  }​
 h1.page{
 	font-family: "Baskerville bold";
 	letter-spacing: 0px;
