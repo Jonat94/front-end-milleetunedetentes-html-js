@@ -161,7 +161,7 @@ body {
 	text-align: center;
 	box-sizing:border-box;
 	position:absolute;
-	bottom:13px;
+	bottom:0px;
 	left:0px;
 	width:100%;
 	padding-top:10px;
@@ -175,20 +175,21 @@ h1.home{
 	font-size: 62px;
     font-weight: 100;
     line-height: 20px;
-	margin: 32px 0px 0px 0px;
+	margin: 35px 0px 0px 0px;
 }
 h2.home{
 	font-size: 14px;
-	margin: 14px 0px -6px 0px;
+	margin: 16px 0px -6px 0px;
     font-weight: 1;
     letter-spacing: 1px;
+    line-height: 1.7;
 }
 .txt{
 	font-family: "Baskerville bold";
 	font-size: 16px;
 	letter-spacing: 1px;
 	font-weight: 900;
-	padding-top:25px;
+	padding-top:21px;
 }
 .txt2{
 	font-family: "Baskerville bold";
@@ -199,13 +200,13 @@ h2.home{
 	padding-top:10px;
 	padding-bottom: 10px;
 }
-#tel{
+.contact-txt{
 	font-family: "Baskerville regular";
-	font-size: 14px;
-	letter-spacing: 1px;
+	font-size: 13px;
+	letter-spacing: 0px;
 	font-weight: 400;
 	padding-top:0px;
-	padding-bottom: 10px;
+	padding-bottom: 5px;
 }
 .txt-light{
 	font-size: 12px;
@@ -235,7 +236,7 @@ h2.home{
 
 .contact{
 	box-sizing:border-box;
-	width:90%;
+	width:88%;
 	margin-top: 8px;
 	margin-left: auto;
     margin-right: auto;
@@ -246,34 +247,44 @@ h2.home{
     background-color:  rgb(237, 219, 218,0.65);
 	border-radius: 6px;
 	height: 77px;
-	vertical-align: top;
-	
+	/*vertical-align: top;*/
+	justify-content: space-evenly;
 }
 .contact-card{
-    margin :10px;
+    margin :12px;
+    width:50%;
 }
 .contact:hover{
 	/*text-decoration: underline;*/
-	border: 1px solid rgba(194, 184, 184, 0.85);
-	background-color:  rgb(231, 219, 219,0.2);
+	/*border: 1px solid rgba(194, 184, 184, 0.85);*/
+	/*background-color:  rgb(231, 219, 219,0.2);*/
+}
+img.insta{
+    vertical-align: middle;
 }
 
-img.picto {
-	vertical-align:middle;
-	margin-top:6px;
+.social{
+    margin:13px;
 }
+
+
+img.homemain {
+	vertical-align:middle;
+	margin-top:26px;
+}
+/*
 img.doctolib {
 	vertical-align:middle;
 	margin-top:9px;
-}
-
+}*/
+/*
 .cta-title{
 	margin-top:5px;
 	margin-bottom: 0px;
 font-size: 11px;
 	color:#1a1818;
 	font-weight: 400;
-}
+}*/
 
 
 .topbar{
@@ -290,12 +301,23 @@ font-size: 11px;
     width: 100%; /* Will shrink image to 30% of its original width */
     height: auto;    
   }​
-h1.page{
+
+
+
+  h1.page{
 	font-family: "Baskerville bold";
 	letter-spacing: 0px;
-	font-size: 21px;
+	font-size: 28px;
 	margin-top: 30px;
 }
+
+.pagetitle{
+    font-family: "Baskerville bold";
+	letter-spacing: 0px;
+	font-size: 28px;
+	margin-top: 30px; 
+}
+
 h2.page{
 	font-family: "Baskerville bold";
 	text-align: center;
