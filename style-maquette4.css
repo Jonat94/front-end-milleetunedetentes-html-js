@@ -360,7 +360,8 @@ h3.page{
 p.page{
 	text-align: left;
 	font-size: 13px;
-	line-height: 30px;
+    line-height: 30px;
+    margin-top: 20px;
 }
 p.pagecenter{
 	text-align: center;
