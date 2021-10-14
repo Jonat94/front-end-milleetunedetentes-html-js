@@ -118,7 +118,7 @@ footer{
     bottom:0px;
     left:0px;
     width:100%;
-    padding-bottom:20px;
+    padding-bottom:18px;
 }
 .social-link{
     color: #1a1818;
@@ -176,7 +176,8 @@ h2.home{
     justify-content: space-evenly;
 }
 .contact-card{
-    margin :10px;
+    margin-top: 10px;
+    margin-bottom: 5px;
     width:50%;
 }
 .contact-divider {
@@ -267,9 +268,9 @@ h2.page-title{
     .blochome-contact{
         margin-top: 11px;
    }
-    .content-footer{
+    /* .content-footer{
         padding-bottom:20px;
-   }
+   } */
 }
 @media screen and (max-width:530px) {
     .blocpage{
@@ -303,7 +304,7 @@ h2.page-title{
     .blochome-baseline {
         font-size:15px;
    }
-    .content-footer{
-        padding-bottom: 20px;
-   }
+    /* .content-footer{
+        padding-bottom: 18px;
+   } */
 }
