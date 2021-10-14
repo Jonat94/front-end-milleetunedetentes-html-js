@@ -105,9 +105,9 @@ div#propos>div.content-top>p a.reflink, div#propos>div.content-top>p a.reflink:v
     font-family: "Baskerville regular";
     color: #1a1818;
 }
-footer{
+/*footer{
     background-color: beige;
-}
+}*/
 .content-top{
     width:100%;
     padding-left: 40px;
@@ -247,7 +247,7 @@ h2.page-title{
         padding-inline-start: 0px;
         width: 100%;
         min-width:350px;
-        background-color: rgb(240, 240, 240);
+        background-color: rgb(235, 230, 230,0.8);
         margin: 0px;
         padding-top: 10px;
         padding-bottom: 10px;
@@ -255,7 +255,7 @@ h2.page-title{
     nav li{
         padding: 4px 13px 5px 21px;
         display: inline-block;
-        background-position: left 8px;
+        background-position: 3px 8px;
         background-size: 10px;
    }
    .navlink {
