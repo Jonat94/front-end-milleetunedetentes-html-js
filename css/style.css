@@ -256,7 +256,11 @@ h2.page-title{
         padding: 4px 13px 5px 21px;
         display: inline-block;
         background-position: left 8px;
+        background-size: 10px;
    }
+   .navlink {
+    font-weight: 100;
+}
     .visible{
         top:47px;
         min-height: 562px;
