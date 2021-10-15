@@ -1,6 +1,7 @@
 * {
     box-sizing: border-box;
-    margin: 0 
+    margin: 0;
+    font-weight: normal;
 }
 html,body {
     background-color: #eadcde;
@@ -74,10 +75,11 @@ nav li {
     display:none;
 }
 .navlink {
+    font-family: "Baskerville bold";
     color: #1a1818;
     font-size: 13px;
     letter-spacing: 1px;
-    font-weight: 600;
+    /* font-weight: 600; */
     text-decoration: none;
 }
 .navlink:hover{
@@ -128,14 +130,14 @@ div#propos>div.content-top>p a.reflink, div#propos>div.content-top>p a.reflink:v
 h1.home{
     font-family: "bickham-script-pro-3";
     font-size: 62px;
-    font-weight: 100;
+    /* font-weight: 100; */
     line-height: 20px;
     margin: 35px 0px 0px 0px;
 }
 h2.home{
     font-size: 14px;
     margin: 16px 0px -6px 0px;
-    font-weight: 1;
+    /* font-weight: 1; */
     letter-spacing: 1px;
     line-height: 1.7;
     white-space: nowrap;
@@ -174,6 +176,8 @@ h2.home{
     background-color: rgb(237, 219, 218,0.65);
     border-radius: 6px;
     justify-content: space-evenly;
+}
+.blochome-title{
 }
 .contact-card{
     margin-top: 10px;
@@ -215,23 +219,23 @@ img.homemain {
 h1.page-title{
     font-family: "Baskerville bold";
     font-size: 21px;
-    margin-top: 30px;
+    margin-top: 21px;
 }
 h2.page-title{
     font-family: "Baskerville bold";
     font-size: 15px;
-    margin-top: 30px;
+    margin-top: 21px;
 }
 .page-text{
     font-size: 13px;
     line-height: 30px;
-    margin-top: 14px;
+    margin-top: 17px;
 }
 .centertxt{
     text-align: center;
 }
-.boldtxt{
-    font-weight: bold;
+b{
+    font-family: "Baskerville bold"; 
 }
 @media screen and (max-width:1180px) {
     .maincontener {
@@ -259,7 +263,7 @@ h2.page-title{
         background-size: 10px;
    }
    .navlink {
-    font-weight: 100;
+    /* font-weight: 100; */
 }
     .visible{
         top:47px;
