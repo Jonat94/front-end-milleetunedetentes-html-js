@@ -20,7 +20,7 @@
 		<meta name="twitter:image" content="https://jonaivs.gitlab.io/1001detente/images/og-image.jpg">
 	
 		
-		<link type="text/css" rel="stylesheet" href="./css/style.css">
+		<link type="text/css" rel="stylesheet" href="./css/style-player.css">
 		<link rel="stylesheet" type="text/css" href="./css/player.css"/>
 		
 	</head>
@@ -56,26 +56,19 @@
 
 
 									<!--debut player-->
-									<div id="single-song-player">
+									<div id="player">
 									
-										<img amplitude-song-info="cover_art_url" amplitude-main-song-info="true"/>
-										<div class="bottom-container">
-											<progress class="amplitude-song-played-progress" amplitude-main-song-played-progress="true" id="song-played-progress"></progress>
-									  </div>
 									
-									  <div class="time-container">
-										<span class="current-time">
-										  <span class="amplitude-current-minutes" amplitude-main-current-minutes="true"></span>:<span class="amplitude-current-seconds" amplitude-main-current-seconds="true"></span>
-										</span>
-										<span class="duration">
-										  <span class="amplitude-duration-minutes" amplitude-main-duration-minutes="true"></span>:<span class="amplitude-duration-seconds" amplitude-main-duration-seconds="true"></span>
-										</span>
-									  </div>
+										<div class="amplitude-stop"></div>
+										<div class="amplitude-play-pause"></div>
+										<div class="player-right">
+												<div id=progressbar>
+														<div id="fill"></div>
+													</div>
+													<span id="time"></span>
+										</div>
 									
-									  <div class="control-container">
-										<div class="amplitude-play-pause" amplitude-main-play-pause="true" id="play-pause"></div>
-									  </div>
-
+									
 									</div>
 									<!--fin player-->
 
@@ -155,14 +148,40 @@
 			Amplitude.init({
 			"songs": [
 			  {
-				"name": "Risin' High (feat Raashan Ahmad)",
-				"artist": "Ancient Astronauts",
-				"album": "We Are to Answer",
 				"url": "./audio/audio.mp3",
-				"cover_art_url": "../cover.jpg"
 			  }
-			]
-		  });
+			],
+			callbacks: {
+			 timeupdate: function(){
+				 //let time = 0;
+				//  console.log(Amplitude.getSongPlayedPercentage());
+				
+				
+
+					 let time = Math.round(Amplitude.getSongDuration() - Amplitude.getSongPlayedSeconds() );
+				 let minutes = Math.floor(time / 60);
+				 let seconds = time - minutes * 60;
+
+				 if(time !== time)
+				 {
+				 document.getElementById('time').innerHTML = 'Message vocal: -3:42 min';
+				 }
+				 else{
+				//  document.getElementById('progress').innerHTML = Math.round( Amplitude.getSongPlayedPercentage() ) + '%';
+				 document.getElementById('time').innerHTML = 'Message vocal:  -' + minutes + ':' + String(seconds).padStart(2, '0') + ' min';
+				 const div = document.querySelector('#fill');
+				 div.style.width = Amplitude.getSongPlayedPercentage()  + '%';
+				//  document.getElementsById('progressbar').className.setAttribute('width', Math.round( Amplitude.getSongPlayedPercentage() ) + '%');
+				 
+
+				}
+				}
+			},
+			debug :true
+			});
+			// document.getElementById('progress').innerHTML = '0%  -' + Math.floor(Amplitude.getSongDuration() / 60) ;
+			
+			// Amplitude.setDebug( true );
 				</script>
 	</body>
 </html>

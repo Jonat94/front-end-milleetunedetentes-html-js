@@ -1,24 +1,72 @@
 div.amplitude-play-pause {
-    width: 30px;
-    height: 30px;
+    width: 24px;
+    height: 22px;
     cursor: pointer;
     display:inline-block;
      /* float: left;  */
     /* margin-left: 10px; */
-    background-color: white; 
+   
+
   }
   
   div.amplitude-play-pause.amplitude-paused {
-    background: url('../iconstar.png');
-    background-size: cover;
+    background: url('../images/play.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 24px; 
+
   }
   
   div.amplitude-play-pause.amplitude-playing {
-    background: url('../iconstar.png');
-    background-color:blue;
-    background-size: cover;
+    /* background: url('../iconstar.png'); */
+    background: url('../images/pause.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 24px; 
+    /* background-size: cover; */
   }
 
-  div.control-container{
-      /* width:100px; */
+  div.amplitude-stop {
+    /* background: url('../iconstar.png'); */
+    width: 24px;
+    height: 22px;
+    cursor: pointer;
+    display:inline-block;
+    background: url('../images/rewind.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 24px; 
+  }
+div#player{
+  margin-top: 10px;
+  margin-right: auto;
+  margin-left: auto;
+  width: 206px;
+  height: 31px;
+  background-color: #eadcde;
+  border-radius: 5px;
+  vertical-align: middle;
+  padding-top: 4px;
+  padding-right: 2px;
+}
+  
+.player-right{
+  margin-top: 2px;
+  display:inline-block;
+  vertical-align: top;
+  text-align: right;
+}
+  div#progressbar{
+    width:130px;
+    /* padding-top: 1px; */
+background-color: rgb(176, 165, 161);
+  }
+  div#fill{
+width:1%;
+padding-top: 2px;
+background-color: white;
+  }
+  #time{
+    font-size:9px;
+    margin: 0;
   }
