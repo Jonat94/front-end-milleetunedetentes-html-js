@@ -5,28 +5,39 @@ div.play {
     display:inline-block;
     background-color:  rgb(170, 154, 112);
     border-radius: 6px;
+    background: url('../images/play.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
      /* float: left;  */
     /* margin-left: 10px; */
     /* border:solid black 1px; */
     margin : 2px;
 
   }
-  
-  div.play-pause.amplitude-paused {
-    background: url('../images/play.png');
+/*   
+  div.play:hover{
+    background: url('../images/play-hover.png');
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 24px; 
+    background-size: cover;
+  } */
+
+  div.play-pause.amplitude-paused {
+    background: url('../images/pause.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
 
   }
   
   div.amplitude-play-pause.amplitude-playing {
-    /* background: url('../iconstar.png'); */
-    background: url('../images/pause2.png');
+    background: url('../iconstar.png');
+    background: url('../images/pause.png');
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 24px 20px; 
-    /* background-size: cover; */
+   
+    background-size: cover;
   }
 
   div.stop {
@@ -38,11 +49,11 @@ div.play {
     cursor: pointer;
     display:inline-block;
     margin:2px;
-    margin-right: 3px;
-    /* background: url('../images/rewind.png');
+    margin-right: 2px;
+    background: url('../images/stop.png');
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 24px;  */
+    background-size: cover;
     /* border:solid black 1px; */
   }
 div#player{
@@ -50,14 +61,14 @@ div#player{
   margin-right: auto;
   margin-left: auto;
   width: 200px;
-  height: 28px;
+  height: 27px;
   background-color:rgb(237, 219, 218);
   /* background-color: #eadcde; */
   border-radius: 5px;
   /*  vertical-align: middle; */
   padding-top: 3px;
   /* padding-right: 2px; */
-  padding-left: 7px;
+  padding-left: 6px;
   text-align: left; 
   /* border:solid black 1px; */
 }

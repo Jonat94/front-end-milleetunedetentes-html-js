@@ -58,7 +58,7 @@
 									<div id="player">
 									
 									
-                                            <div class="stop"></div><div class="play"></div><div class="player-right">
+                                            <div class="stop amplitude-stop"></div><div class="play amplitude-play-pause"></div><div class="player-right">
                                                     <div id=progressbar>
                                                             <div id="fill"></div>
                                                         </div>
@@ -172,9 +172,12 @@
     
                     }
                     }
-                },
+                ,
+				ended: function(){
+					document.querySelector('#fill').style.width = '1%';
+				},
                 debug :true
-                });
+                }});
                 // document.getElementById('progress').innerHTML = '0%  -' + Math.floor(Amplitude.getSongDuration() / 60) ;
                 
                 // Amplitude.setDebug( true );
