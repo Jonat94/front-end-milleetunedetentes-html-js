@@ -62,7 +62,7 @@
                                                     <div id=progressbar>
                                                             <div id="fill"></div>
                                                         </div>
-                                                        <div id="time">Message vocal: -1:02 min</div>
+                                                        <div id="time">Ecouter mon vocal: -1:02 min</div>
                                             </div>
                                         
                                         
@@ -160,11 +160,11 @@
     
                      if(time !== time)
                      {
-                     document.getElementById('time').innerHTML = 'Message vocal: -1:02 min';
+                     document.getElementById('time').innerHTML = 'Ecouter ma présentation: -1:02 min';
                      }
                      else{
                     //  document.getElementById('progress').innerHTML = Math.round( Amplitude.getSongPlayedPercentage() ) + '%';
-                     document.getElementById('time').innerHTML = 'Message vocal:  -' + minutes + ':' + String(seconds).padStart(2, '0') + ' min';
+                     document.getElementById('time').innerHTML = 'Ecouter ma présentation: -' + minutes + ':' + String(seconds).padStart(2, '0') + ' min';
                      const div = document.querySelector('#fill');
                      div.style.width = Amplitude.getSongPlayedPercentage()  + '%';
                     //  document.getElementsById('progressbar').className.setAttribute('width', Math.round( Amplitude.getSongPlayedPercentage() ) + '%');
