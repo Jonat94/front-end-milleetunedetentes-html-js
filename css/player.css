@@ -41,7 +41,7 @@ div#player{
   margin-top: 10px;
   margin-right: auto;
   margin-left: auto;
-  width: 240px;
+  width: 205px;
   height: 32px;
   background-color: rgb(219, 211, 200);
   /* background-color: #eadcde; */
@@ -62,7 +62,7 @@ div#player{
   padding-left: 3px; */
 }
   div#progressbar{
-    width:164px;
+    width:133px;
     /* padding-top: 1px; */
 background-color: rgb(176, 165, 161);
 position: absolute;
