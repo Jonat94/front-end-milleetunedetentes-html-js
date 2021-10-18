@@ -3,7 +3,7 @@
 	<head>
 		<title>Mille et une détentes</title>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta name="description" content="Mon engagement ? Faire de votre détente ma principale satisfaction.">
 		<meta name="keywords" content="spa praticienne, massage à domicile">
 		<meta name="author" content="Mille et une détentes">
@@ -20,7 +20,8 @@
 		<meta name="twitter:image" content="https://jonaivs.gitlab.io/1001detente/images/og-image.jpg">
 	
 
-		<link type="text/css" rel="stylesheet" href="./css/style.css">
+        <link type="text/css" rel="stylesheet" href="./css/style-waudio.css">
+        <link rel="stylesheet" type="text/css" href="./css/player.css"/>
 	</head>
 	<body>
 		<div class="maincontener">
@@ -46,12 +47,34 @@
 									<h1 class="home">Mille&nbsp;et&nbsp;Une&nbsp;détentes</h1>
 									<h2 class="home">SPA&nbsp;PRATICIENNE&nbsp;-&nbsp;MASSAGE&nbsp;BIEN-ÊTRE&nbsp; <br>PRATICIENNE&nbsp;BEAUTÉ </h2>
 								</div>
-								<div class="blochome-vocal">
+                                
+                                
+                                <div class="blochome-vocal">
 									<img src="./images/zen4.png" alt="spa praticienne massage" class="homemain" width="170">
 									<p class="blochome-baseline">Mon engagement ?</p>
 									<p class="blochome-baseline">Faire de votre détente ma principale <br>satisfaction. </p>
-								</div>
-								<div class="blochome-contact">
+                                
+                                	<!--debut player-->
+									<div id="player">
+									
+									
+                                            <div class="amplitude-stop"></div>
+                                            <div class="amplitude-play-pause"></div>
+                                            <div class="player-right">
+                                                    <div id=progressbar>
+                                                            <div id="fill"></div>
+                                                        </div>
+                                                        <div id="time"></div>
+                                            </div>
+                                        
+                                        
+                                        </div>
+                                        <!--fin player-->
+                                
+                                </div>
+                                
+                                
+                                <div class="blochome-contact">
 									<div class="contact-card">
 										<p class="contact-txt">INTERVIENT À <br>DOMICILE </p>
 										<p class="contact-txt">ROUEN - PARIS</p>
@@ -66,7 +89,7 @@
 							<div class="content-footer">
 								<div class="social centertxt">
 									<a href="https://www.instagram.com/mille.et.une.detentes/" target="_blank" class="social-link">
-										<img src="./images/insta.png" alt="insta:mille.et.une.detente" width="25" class="insta">insta: mille.et.une.detentes</a>
+										<img src="./images/insta.png" alt="insta:mille.et.une.detente" width="25" class="insta"><!--insta: mille.et.une.detentes--></a>
 								</div>
 							</div>
 						</div>
@@ -116,6 +139,47 @@
 				</footer>
 			</div>
 		</div>
-		<script src="./js/nav.js"></script>
+        <script src="./js/nav.js"></script>
+        <script src="./js/amplitude.min.js"></script>
+        <script>
+		
+                Amplitude.init({
+                "songs": [
+                  {
+                    "url": "./audio/audio.mp3",
+                  }
+                ],
+                callbacks: {
+                 timeupdate: function(){
+                     //let time = 0;
+                    //  console.log(Amplitude.getSongPlayedPercentage());
+                    
+                    
+    
+                         let time = Math.round(Amplitude.getSongDuration() - Amplitude.getSongPlayedSeconds() );
+                     let minutes = Math.floor(time / 60);
+                     let seconds = time - minutes * 60;
+    
+                     if(time !== time)
+                     {
+                     document.getElementById('time').innerHTML = 'Message vocal: -1:02 min';
+                     }
+                     else{
+                    //  document.getElementById('progress').innerHTML = Math.round( Amplitude.getSongPlayedPercentage() ) + '%';
+                     document.getElementById('time').innerHTML = 'Message vocal:  -' + minutes + ':' + String(seconds).padStart(2, '0') + ' min';
+                     const div = document.querySelector('#fill');
+                     div.style.width = Amplitude.getSongPlayedPercentage()  + '%';
+                    //  document.getElementsById('progressbar').className.setAttribute('width', Math.round( Amplitude.getSongPlayedPercentage() ) + '%');
+                     
+    
+                    }
+                    }
+                },
+                debug :true
+                });
+                // document.getElementById('progress').innerHTML = '0%  -' + Math.floor(Amplitude.getSongDuration() / 60) ;
+                
+                // Amplitude.setDebug( true );
+                    </script>
 	</body>
 </html>
