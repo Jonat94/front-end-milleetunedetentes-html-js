@@ -50,7 +50,7 @@ html,body {
 nav{
     position:absolute;
     left:-258px;
-    top:51px;
+    top:54px;
     width:240px;
     font-size: 14px;
 }
@@ -137,13 +137,13 @@ div#propos>div.content-top>p a.reflink, div#propos>div.content-top>p a.reflink:v
 }
 h1.home{
     font-family: "bickham-script-pro-3";
-    font-size: 62px;
+    font-size: 70px;
     /* font-weight: 100; */
     line-height: 20px;
     margin: 35px 0px 0px 0px;
 }
 h2.home{
-    font-size: 14px;
+    font-size: 13px;
     margin: 16px 0px -6px 0px;
     /* font-weight: 1; */
     letter-spacing: 1px;
@@ -202,6 +202,7 @@ h2.home{
 img.insta{
     vertical-align: middle;
     margin: 6px;
+    width: 22px;
 }
 .social{
     margin-top: 7px;
@@ -209,8 +210,8 @@ img.insta{
 }
 img.homemain {
     vertical-align:middle;
-    margin-top:27px;
-    margin-bottom: 19px;
+    margin-top:42px;
+    margin-bottom: 18px;
     width:168px; 
 }
 .topbar{

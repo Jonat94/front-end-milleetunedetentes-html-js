@@ -67,7 +67,7 @@
                                                     <div id=progressbar>
                                                             <div id="fill"></div>
                                                         </div>
-                                                        <div id="time">Ecouter ma présentation: -1:02 min</div>
+                                                        <div id="time">Écouter ma présentation: -1:02 min</div>
                                             </div>
                                         
                                         
@@ -94,7 +94,7 @@
 										</div>
 								<div class="social centertxt">
 									<a href="https://www.instagram.com/mille.et.une.detentes/" target="_blank" class="social-link">
-										<img src="./images/insta.png" alt="insta:mille.et.une.detente" width="25" class="insta">insta: mille.et.une.detentes</a>
+										<img src="./images/insta.png" alt="insta:mille.et.une.detente" class="insta">insta: mille.et.une.detentes</a>
 								</div>
 							</div>
 						</div>
@@ -167,11 +167,11 @@
     
                      if(time !== time)
                      {
-                     document.getElementById('time').innerHTML = 'Ecouter ma présentation: -1:02 min';
+                     document.getElementById('time').innerHTML = 'Écouter ma présentation: -1:02 min';
                      }
                      else{
                     //  document.getElementById('progress').innerHTML = Math.round( Amplitude.getSongPlayedPercentage() ) + '%';
-                     document.getElementById('time').innerHTML = 'Ecouter ma présentation: -' + minutes + ':' + String(seconds).padStart(2, '0') + ' min';
+                     document.getElementById('time').innerHTML = 'Écouter ma présentation: -' + minutes + ':' + String(seconds).padStart(2, '0') + ' min';
                      const div = document.querySelector('#fill');
                      div.style.width = Amplitude.getSongPlayedPercentage()  + '%';
                     //  document.getElementsById('progressbar').className.setAttribute('width', Math.round( Amplitude.getSongPlayedPercentage() ) + '%');
