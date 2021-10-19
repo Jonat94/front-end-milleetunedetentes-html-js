@@ -58,8 +58,8 @@ div.play {
   }
 div#player{
   margin-top: 9px;
-  margin-right: auto;
-  margin-left: auto;
+  /* margin-right: auto; */
+  margin-left: 81px;
   width: 266px;
   height: 29px;
   background-color:rgb(237, 219, 218, 0.3);
