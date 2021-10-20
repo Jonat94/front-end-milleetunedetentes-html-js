@@ -84,10 +84,11 @@ nav li {
 }
 
 .conteneur-player{
-    width: 300px;
-margin-right: auto;
-margin-left: auto;
-padding-right: 14px;
+    /* width: 300px; */
+    margin-top: 9px;
+    margin-right: auto;
+    margin-left: auto;
+    padding-right: 14px;
 }
 
 .navlink:hover{
@@ -144,7 +145,7 @@ h1.home{
 }
 h2.home{
     font-size: 13px;
-    margin: 16px 0px -6px 0px;
+    margin: 17px 0px -6px 0px;
     /* font-weight: 1; */
     letter-spacing: 1px;
     line-height: 1.7;
@@ -210,9 +211,9 @@ img.insta{
 }
 img.homemain {
     vertical-align:middle;
-    margin-top:42px;
-    margin-bottom: 18px;
-    width:168px; 
+    margin-top:29px;
+    margin-bottom: 20px;
+    width:168px;
 }
 .topbar{
     background-color:rgba(255, 255, 255, 0.2);
@@ -277,6 +278,11 @@ b{
    .navlink {
     /* font-weight: 100; */
 }
+  img.homemain {
+        width:150px;
+        margin-bottom: 19px;
+        margin-top: 27px;
+   }
     .visible{
         top:47px;
         min-height: 562px;
@@ -286,7 +292,8 @@ b{
         height:609px;
    }
     .blochome-contact{
-        margin-top: 11px;
+        /* margin-top: 11px; */
+        width: 84%;
    }
 
     /* .content-footer{
@@ -303,7 +310,7 @@ b{
     margin-top: 17px;
 }
 }
-@media screen and (max-width:460px) {
+@media screen and (max-width:471px) {
     .visible{
         top: 75px;
         min-height: 534px;
@@ -314,7 +321,8 @@ b{
         padding-right: 10px;
    }
     h1.home{
-        font-size: 57px;
+        font-size: 62px;
+        margin-top: 27px;
    }
     h2.home{
         font-size: 13px;
@@ -325,10 +333,16 @@ b{
         white-space: nowrap;
    }
     img.homemain {
-        width:150px 
+         width:140px;
+         margin-bottom: 17px;
+         margin-top: 25px;
    }
+   
     .blochome-baseline {
-        font-size:15px;
+        font-size: 14px;
+   }
+   .conteneur-player{
+       margin-top: 9px;
    }
     /* .content-footer{
         padding-bottom: 18px;
