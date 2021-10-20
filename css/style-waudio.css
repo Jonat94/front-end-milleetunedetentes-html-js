@@ -233,6 +233,7 @@ h1.page-title{
     font-family: "Baskerville bold";
     font-size: 21px;
     margin-top: 31px;
+    margin-bottom: 22px;
 }
 h2.page-title{
     font-family: "Baskerville bold";
@@ -242,7 +243,7 @@ h2.page-title{
 .page-text{
     font-size: 13px;
     line-height: 30px;
-    margin-top: 18px;
+    margin-top: 9px;
 }
 .centertxt{
     text-align: center;
@@ -263,6 +264,53 @@ b{
     background-position: center;
     /* background-size: cover; */
 }
+
+
+    .decoration::before{
+        /* margin-top: 17px; */
+        /* margin-bottom: 20px; */
+        content: '';
+        background: url(../images/deco-title-left.svg) no-repeat left top;
+        /* margin-right: auto; */
+        /* margin-left: auto; */
+        width: 74px;
+        height: 16px;
+        /* padding-bottom: 38px; */
+        /* padding-top: 10px; */
+        margin-right: 9px;
+        background-repeat: no-repeat;
+        background-position: center;
+        display: inline-block;
+        opacity: 0.2;
+        /* background-size: cover; */
+    }
+
+.decoration::after{
+    content: '';
+    background: url(../images/deco-title-right.svg) no-repeat left top;
+    width: 60px;
+    height: 16px;
+    margin-left: 14px;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    opacity: 0.2;
+}
+
+.deco-right{
+    margin-top: 17px;
+    margin-bottom: 20px;
+    background: url(../images/deco-title-right.svg) no-repeat left top;
+    margin-right: auto;
+    margin-left: auto;
+    width: 228px;
+    height: 14px;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* background-size: cover; */
+}
+
+
 @media screen and (max-width:1180px) {
     .maincontener {
         height: 626px;
