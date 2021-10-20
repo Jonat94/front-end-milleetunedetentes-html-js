@@ -250,6 +250,10 @@ h2.page-title{
 b{
     font-family: "Baskerville bold"; 
 }
+
+.spacer{
+    margin-top:21px;
+}
 @media screen and (max-width:1180px) {
     .maincontener {
         height: 626px;
