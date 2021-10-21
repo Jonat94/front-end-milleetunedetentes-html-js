@@ -342,7 +342,7 @@ b{
     display: inline-block;
     opacity: 0.14;
 }
-
+/*
 .deco-right{
     margin-top: 17px;
     margin-bottom: 20px;
@@ -353,8 +353,8 @@ b{
     height: 14px;
     background-repeat: no-repeat;
     background-position: center;
-    /* background-size: cover; */
-}
+    background-size: cover;
+}*/
 
 
 @media screen and (max-width:1180px) {
@@ -451,6 +451,14 @@ b{
    .conteneur-player{
        margin-top: 9px;
    }
+   .decoration::before{
+    display: none;
+}
+
+.decoration::after{
+display: none;
+}
+
     /* .content-footer{
         padding-bottom: 18px;
    } */
