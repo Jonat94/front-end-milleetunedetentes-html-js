@@ -239,7 +239,7 @@ h1.page-title{
 }
 h2.page-title{
     font-family: "Baskerville bold";
-    font-size: 15px;
+    font-size: 14px;
     margin-top: 30px;
     margin-bottom: 16px;
 }
@@ -250,10 +250,11 @@ h2.page-title{
 }
 
 .partenariat{
-    width: 80%;
+    width: 100%;
     margin-top: 15px;
     margin-left: auto;
     margin-right: auto;
+    margin-bottom: 38px;
     display: flex;
     /* background-color: rgb(237, 219, 218,0.65); */
     /* border-radius: 6px; */
@@ -264,7 +265,7 @@ h2.page-title{
     /* margin-bottom: 4px; */
     margin-right: 15px;
     margin-left: 15px;
-    width: 50%;
+    width: 166px;
     border-radius: 10px;
     /* background-color: lightgray; */
     background-color: rgb(237, 219, 218,0.65);
@@ -285,10 +286,10 @@ img.partenariat-logo{
 }
 
 ul.formation{
-    padding-inline-start: 3px;
+    padding-inline-start: 26px;
     margin-top: 20px;
 }
-ul.formation li{font-size: 13px;padding: 3px 34px 4px 14px;list-style: none;background: url(../images/circle.svg) no-repeat left top;background-size: 5px;background-position: left 11px;text-align: left;line-height: 1.6;}
+ul.formation li{font-size: 13px;padding: 5px 11px 5px 15px;list-style: none;background: url(../images/puce-menu.svg) no-repeat left top;background-size: 5px;background-position: 4px 14px;text-align: left;line-height: 1.6;}
 
 .centertxt{
     text-align: center;
