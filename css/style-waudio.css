@@ -232,19 +232,57 @@ img.homemain {
 h1.page-title{
     font-family: "Baskerville bold";
     font-size: 21px;
-    margin-top: 31px;
-    margin-bottom: 22px;
+    margin-top: 29px;
+    margin-bottom: 28px;
+    /* margin-right: auto; */
+    /* margin-left: auto; */
 }
 h2.page-title{
     font-family: "Baskerville bold";
     font-size: 15px;
-    margin-top: 27px;
+    margin-top: 30px;
+    margin-bottom: 16px;
 }
 .page-text{
     font-size: 13px;
     line-height: 30px;
     margin-top: 9px;
 }
+
+.partenariat{
+    width: 91%;
+    margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    /* background-color: rgb(237, 219, 218,0.65); */
+    /* border-radius: 6px; */
+    justify-content: space-evenly;
+}
+.partenariat-card{
+    /* margin-top: 8px; */
+    /* margin-bottom: 4px; */
+    margin: 13px;
+    width: 50%;
+    border-radius: 5px;
+    /* background-color: lightgray; */
+    background-color: rgb(237, 219, 218,0.65);
+    padding: 14px;
+}
+.partenariat-txt{
+    font-size: 10px;
+    margin-top: 5px;
+    line-height: 1.6;
+}
+img.partenariat-logo{
+    margin-top: 0px;
+}
+
+ul.formation{
+    padding-inline-start: 10px;
+}
+ul.formation li{font-size: 13px;padding: 3px 34px 4px 14px;list-style: none;background: url(../images/circle.svg) no-repeat left top;background-size: 5px;background-position: left 11px;text-align: left;line-height: 1.6;}
+
 .centertxt{
     text-align: center;
 }
@@ -273,28 +311,28 @@ b{
         background: url(../images/deco-title-left.svg) no-repeat left top;
         /* margin-right: auto; */
         /* margin-left: auto; */
-        width: 74px;
-        height: 16px;
+        width: 73px;
+        height: 19px;
         /* padding-bottom: 38px; */
         /* padding-top: 10px; */
-        margin-right: 9px;
+        margin-right: -3px;
         background-repeat: no-repeat;
         background-position: center;
         display: inline-block;
-        opacity: 0.2;
+        opacity: 0.3;
         /* background-size: cover; */
     }
 
 .decoration::after{
     content: '';
     background: url(../images/deco-title-right.svg) no-repeat left top;
-    width: 60px;
-    height: 16px;
-    margin-left: 14px;
+    width: 69px;
+    height: 18px;
+    margin-left: -2px;
     background-repeat: no-repeat;
     background-position: center;
     display: inline-block;
-    opacity: 0.2;
+    opacity: 0.3;
 }
 
 .deco-right{
