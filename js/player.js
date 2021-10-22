@@ -33,6 +33,6 @@
 				ended: function () {
 					document.querySelector('#fill').style.width = '0%';
 				},
-				debug: true
+				debug: false
 			}
 		});
