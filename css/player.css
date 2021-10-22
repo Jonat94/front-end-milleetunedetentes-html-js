@@ -41,12 +41,12 @@ div.stop {
 div#player{
   margin-right: auto;
   margin-left: auto;
-  width: 279px;
+  width: 285px;
   height: 31px;
   background-color:rgb(237, 219, 218, 0.3);
   border-radius: 5px;
   padding-top: 5px;
-  padding-left: 8px;
+  padding-left: 10px;
   text-align: left;
 }
 div#player:hover{
