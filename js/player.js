@@ -3,7 +3,7 @@ function testfunc() {
 	let time = Math.round(Amplitude.getSongDuration() - Amplitude.getSongPlayedSeconds());
 	//test si time est un nombre
 	if (time !== time) {
-		return '';
+		return 'Écouter ma présentation';
 	}
 	let minutes = Math.floor(time / 60);
 	let seconds = time - minutes * 60;
@@ -18,7 +18,7 @@ Amplitude.init({
 	],
 	callbacks: {
 		timeupdate: function () {
-			console.log(testfunc());
+			//console.log(testfunc());
 			document.getElementById('time').innerHTML = testfunc();
 			const div = document.querySelector('#fill');
 			div.style.width = Amplitude.getSongPlayedPercentage() + '%';
