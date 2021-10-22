@@ -58,7 +58,20 @@ div.stop {
 }
 div#player{
   /* margin-top: 9px; */
-  margin-right: auto;margin-left: auto;width: 270px;height: 31px;background-color:rgb(237, 219, 218, 0.3);/* background-color: #eadcde; */border-radius: 5px;/*  vertical-align: middle; */padding-top: 5px;/* padding-right: 2px; */padding-left: 7px;text-align: left;/* border:solid black 1px; */}
+  margin-right: auto;
+  margin-left: auto;
+  width: 280px;
+  height: 31px;
+  background-color:rgb(237, 219, 218, 0.3);
+  /* background-color: #eadcde; */
+  border-radius: 5px;
+  /*  vertical-align: middle; */
+  padding-top: 5px;
+  /* padding-right: 2px; */
+  padding-left: 7px;
+  text-align: left;
+  /* border:solid black 1px; */
+  }
 
 div#player:hover{
 background-color:rgb(237, 219, 218);

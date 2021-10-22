@@ -1,302 +1,185 @@
 <!DOCTYPE HTML>
 <html lang="fr">
-
-<head>
-	<title>Mille et une détentes</title>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Mon engagement ? Faire de votre détente ma principale satisfaction.">
-	<meta name="keywords" content="spa praticienne, massage à domicile">
-	<meta name="author" content="Mille et une détentes">
-
-	<meta property="og:title" content="Mille et une détentes" />
-	<meta property="og:image" content="https://jonaivs.gitlab.io/1001detente/images/og-image.jpg" />
-	<meta property="og:description" content="Mon engagement ? Faire de votre détente ma principale satisfaction." />
-	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://jonaivs.gitlab.io/1001detente/" />
-	<meta name="twitter:card" content="website" />
-	<meta name="twitter:title" content="Mille et une détentes" />
-	<meta name="twitter:description" content="Mon engagement ? Faire de votre détente ma principale satisfaction." />
-	<meta name="twitter:url" content="https://jonaivs.gitlab.io/1001detente/">
-	<meta name="twitter:image" content="https://jonaivs.gitlab.io/1001detente/images/og-image.jpg">
-
-	<link rel=”canonical” href=”http://www.milleetunedetentes.fr/index.html” />
-
-	<link rel="icon" type="image/png" sizes="192x192" href="./images/favicon/android-icon-192x192.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="96x96" href="./images/favicon/favicon-96x96.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="./images/favicon/favicon-16x16.png">
-
-	<link type="text/css" rel="stylesheet" href="./css/style-waudio.css">
-	<link rel="stylesheet" type="text/css" href="./css/player.css" />
-</head>
-
-<body>
-	<div class="maincontener">
-		<div class="bg-image">
-			<div class="blocpage">
-				<nav class="centertxt">
-					<ul>
-						<li>
-							<a href="javascript:void(0);" onclick="closeContent();" class="navlink">Accueil</a>
-						</li>
-						<li>
-							<a href="javascript:void(0);" onclick="openPropos();" class="navlink">À mon propos...</a>
-						</li>
-						<li>
-							<a href="javascript:void(0);" onclick="openCabinet();" class="navlink">Informations
-								pratiques</a>
-						</li>
-
-					</ul>
-				</nav>
-				<main>
-					<div class="visible" id="home">
-						<div class="content-top centertxt">
-							<div class="blochome-title ">
-								<h1 class="home">Mille&nbsp;et&nbsp;Une&nbsp;détentes</h1>
-								<h2 class="home">SPA&nbsp;PRATICIENNE&nbsp;-&nbsp;MASSAGE&nbsp;BIEN-ÊTRE&nbsp;
-									<br>PRATICIENNE&nbsp;BEAUTÉ </h2>
-							</div>
-
-
-							<div class="blochome-vocal">
-								<img src="./images/zen4.png" alt="spa praticienne massage" class="homemain" width="170">
-								<p class="blochome-baseline">Mon engagement ?</p>
-								<p class="blochome-baseline">Faire de votre détente ma principale <br>satisfaction. </p>
-
-								<!--debut player-->
-								<div class="conteneur-player">
-									<div id="player">
-
-
-										<div class="stop amplitude-stop"></div>
-										<div class="play amplitude-play-pause"></div>
-										<div class="player-right amplitude-play">
-											<div id=progressbar>
-												<div id="fill"></div>
-											</div>
-											<div id="time">Écouter ma présentation: -1:02 min</div>
-										</div>
-
-
-									</div>
-								</div>
-								<!--fin player-->
-
-							</div>
-
-
-
-						</div>
-						<div class="content-footer">
-							<div class="blochome-contact centertxt">
-								<div class="contact-card">
-									<p class="contact-txt">INTERVIENT À <br>DOMICILE </p>
-									<p class="contact-txt">ROUEN - PARIS</p>
-								</div>
-								<div class="contact-divider"></div>
-								<div class="contact-card">
-									<p class="contact-txt">POUR ME<br>CONTACTER </p>
-									<p class="contact-txt">TÉL: 06.25.98.36.51</p>
-								</div>
-							</div>
-							<div class="social centertxt">
-								<a href="https://www.instagram.com/mille.et.une.detentes/" target="_blank"
-									class="social-link">
-									<img src="./images/insta.png" alt="insta:mille.et.une.detente" class="insta">insta:
-									mille.et.une.detentes</a>
-							</div>
-						</div>
-					</div>
-					<div class="hidden" id="propos">
-						<div class="topbar">
-							<!--    <a href="javascript:void(0);" onclick="closeContent();"><img src="./images/close.png"
+  <head>
+    <title>Mille et une détentes</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mon engagement ? Faire de votre détente ma principale satisfaction.">
+    <meta name="keywords" content="spa praticienne, massage à domicile">
+    <meta name="author" content="Mille et une détentes">
+    <meta property="og:title" content="Mille et une détentes" />
+    <meta property="og:image" content="http://www.milleetunedetentes.fr/images/og-image.jpg" />
+    <meta property="og:description" content="Mon engagement ? Faire de votre détente ma principale satisfaction." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="http://www.milleetunedetentes.fr" />
+    <meta name="twitter:card" content="website" />
+    <meta name="twitter:title" content="Mille et une détentes" />
+    <meta name="twitter:description" content="Mon engagement ? Faire de votre détente ma principale satisfaction." />
+    <meta name="twitter:url" content="http://www.milleetunedetentes.fr">
+    <meta name="twitter:image" content="http://www.milleetunedetentes.fr/images/og-image.jpg">
+    <link rel=”canonical” href=”http://www.milleetunedetentes.fr/index.html” />
+    <link rel="icon" type="image/png" sizes="192x192" href="./images/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="./images/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon/favicon-16x16.png">
+    <link type="text/css" rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" type="text/css" href="./css/player.css" />
+  </head>
+  <body>
+    <div class="maincontener">
+      <div class="bg-image">
+        <div class="blocpage">
+          <nav class="centertxt">
+            <ul>
+              <li>
+                <a href="javascript:void(0);" onclick="closeContent();" class="navlink">Accueil</a>
+              </li>
+              <li>
+                <a href="javascript:void(0);" onclick="openPropos();" class="navlink">À mon propos...</a>
+              </li>
+              <li>
+                <a href="javascript:void(0);" onclick="openCabinet();" class="navlink">Informations pratiques</a>
+              </li>
+            </ul>
+          </nav>
+          <main>
+            <div class="visible" id="home">
+              <div class="content-top centertxt">
+                <div class="blochome-title ">
+                  <h1 class="home">Mille&nbsp;et&nbsp;Une&nbsp;détentes</h1>
+                  <h2 class="home">SPA&nbsp;PRATICIENNE&nbsp;-&nbsp;MASSAGE&nbsp;BIEN-ÊTRE&nbsp; <br>PRATICIENNE&nbsp;BEAUTÉ </h2>
+                </div>
+                <div class="blochome-vocal">
+                  <img src="./images/zen4.png" alt="spa praticienne massage" class="homemain" width="170">
+                  <p class="blochome-baseline">Mon engagement ?</p>
+                  <p class="blochome-baseline">Faire de votre détente ma principale <br>satisfaction. </p>
+                  <!--debut player-->
+                  <div class="conteneur-player">
+                    <div id="player">
+                      <div class="stop amplitude-stop"></div>
+                      <div class="play amplitude-play-pause"></div>
+                      <div class="player-right amplitude-play">
+                        <div id=progressbar>
+                          <div id="fill"></div>
+                        </div>
+                        <div id="time">Écouter ma présentation: -1:02 min</div>
+                      </div>
+                    </div>
+                  </div>
+                  <!--fin player-->
+                </div>
+              </div>
+              <div class="content-footer">
+                <div class="blochome-contact centertxt">
+                  <div class="contact-card">
+                    <p class="contact-txt">INTERVIENT À <br>DOMICILE </p>
+                    <p class="contact-txt">ROUEN - PARIS</p>
+                  </div>
+                  <div class="contact-divider"></div>
+                  <div class="contact-card">
+                    <p class="contact-txt">POUR ME <br>CONTACTER </p>
+                    <p class="contact-txt">TÉL: 06.25.98.36.51</p>
+                  </div>
+                </div>
+                <div class="social centertxt">
+                  <a href="https://www.instagram.com/mille.et.une.detentes/" target="_blank" class="social-link">
+                    <img src="./images/insta.gif" alt="insta:mille.et.une.detente" class="insta">insta: mille.et.une.detentes </a>
+                </div>
+              </div>
+            </div>
+            <div class="hidden" id="propos">
+              <div class="topbar">
+                <!--    <a href="javascript:void(0);" onclick="closeContent();"><img src="./images/close.png"
                                     alt="Fermer" width="10"></a><a href="javascript:void(0);" onclick="closeContent();" class="default">Fermer</a>-->
-						</div>
-						<div class="holder">
-							<img src="images/bandeauv2.jpg">
-						</div>
-						<div class="content-top">
-							<h1 class="page-title centertxt decoration"> Mon parcours </h1>
-
-							<p class="page-text ">
-								Intervenante dans plusieurs spa-instituts renommés en région parisienne, ainsi qu'à
-								domicile chez des clients particuliers en tant qu'indépendante.</p>
-
-							
-								<h2 class="page-title centertxt ">Mes partenariats</h2>
-
-								<p class="page-text centertxt"> Participation aux protocoles de formation. </p>
-
-
-								<div class="partenariat">
-									<div class="partenariat-card centertxt">
-										<img src="./images/logo-nuxe.jpg" class="partenariat-logo">
-										<p class="partenariat-txt">SPA NUXE</p>
-										<p class="partenariat-txt">Montorgueuil-Paris </p>
-									</div>
-
-									<div class="partenariat-card centertxt">
-										<img src="./images/cinq-mondesV1.jpg" class="partenariat-logo">
-										<p class="partenariat-txt">CINQ MONDES</p>
-										<p class="partenariat-txt">Domaine de la corniche Rolleboise</p>
-									</div>
-								</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-								<h2 class="page-title centertxt ">
-									Mes formations massage
-								</h2>
-
-							
-							<ul class="formation">
-								<li>Certification au massage californien.</li>
-								<li>Certification au massage pierres chaudes.</li>
-								<li>Massage indien Ayurvédique.</li>
-								<li>Formée à la technique polynésienne / lomi-lomi.</li>
-								<li>Certification massage femmes enceintes.</li>
-							</ul>
-							<h2 class="page-title centertxt ">
-								Mes formations esthétique
-							</h2>
-							<ul class="formation">
-								<li>Réhaussement et teinture de cils.</li>
-								<li>Techniques de restructuration des sourcils, technique du mapping, teinture au henné
-									végétal.</li>
-							</ul>
-
-
-							<br><br>
-						</div>
-
-
-
-
-
-					</div>
-					<div class="hidden" id="cabinet">
-						<div class="topbar">
-							<!--  <a href="javascript:void(0);" onclick="closeContent();"><img src="./images/close.png"
+              </div>
+              <div class="holder">
+                <img src="images/bandeauv2.jpg">
+              </div>
+              <div class="content-top">
+                <h1 class="page-title centertxt decoration"> Mon parcours </h1>
+                <p class="page-text "> Intervenante dans plusieurs spa-instituts renommés en région parisienne, ainsi qu'à domicile chez des clients particuliers en tant qu'indépendante.</p>
+                <h2 class="page-title centertxt ">Mes partenariats</h2>
+                <p class="page-text centertxt"> Participation aux protocoles de formation. </p>
+                <div class="partenariat">
+                  <div class="partenariat-card centertxt">
+                    <img src="./images/logo-nuxe.png" class="partenariat-logo">
+                    <p class="partenariat-txt">SPA NUXE</p>
+                    <p class="partenariat-txt">Montorgueuil-Paris </p>
+                  </div>
+                  <div class="partenariat-card centertxt">
+                    <img src="./images/logo-cinqmonde.png" class="partenariat-logo">
+                    <p class="partenariat-txt">CINQ MONDES</p>
+                    <p class="partenariat-txt">Domaine de la corniche Rolleboise</p>
+                  </div>
+                </div>
+                <h2 class="page-title centertxt "> Mes formations massage </h2>
+                <ul class="formation">
+                  <li>Certification au massage californien.</li>
+                  <li>Certification au massage pierres chaudes.</li>
+                  <li>Massage indien Ayurvédique.</li>
+                  <li>Formée à la technique polynésienne / lomi-lomi.</li>
+                  <li>Certification massage femmes enceintes.</li>
+                </ul>
+                <h2 class="page-title centertxt "> Mes formations esthétique </h2>
+                <ul class="formation">
+                  <li>Réhaussement et teinture de cils.</li>
+                  <li>Techniques de restructuration des sourcils, technique du mapping, teinture au henné végétal.</li>
+                </ul>
+                <br>
+                <br>
+              </div>
+            </div>
+            <div class="hidden" id="cabinet">
+              <div class="topbar">
+                <!--  <a href="javascript:void(0);" onclick="closeContent();"><img src="./images/close.png"
                                     alt="Fermer" width="10"></a><a href="javascript:void(0);" onclick="closeContent();" class="default">Fermer</a>-->
-						</div>
-						<div class="holder">
-							<img src="images/bandeau2.jpg">
-						</div>
-						<div class="content-top">
-							<h1 class="page-title centertxt decoration">Informations pratiques</h1>
-							<p class="page-text">Mes prestations de massage s’adressent aux femmes et aux hommes. </p>
-							
-							
-							<h2 class="page-title centertxt ">
-									Prestations massage
-								</h2>
-
-							
-							<ul class="formation">
-								<li>Massage dos (30 min)</li>
-								<li>Massage dos / cuir chevelu /pieds (30 min)</li>
-								<li>Massage relaxant et enveloppant (californien) 1H / 1H30</li>
-								<li>Massage énergisant ayurvédique (indien) 1H</li>
-								<li>Massage voyage en Polynésie (lomi-lomi) 1H / 1H30</li>
-								<li>Massage Femmes enceintes 1 H / 1H30</li>
-								<li>Massage Pierres chaudes 1 H / 1 H30</li>
-								<li>Formule Gommage corps + massage 1 H + réhydratation de la peau</li>
-								<li>Massage en duo possible sur demande</li>
-							</ul>
-							<h2 class="page-title centertxt ">
-								Prestations beauté
-							</h2>
-
-
-							<ul class="formation">
-								<li>Coloration sourcils naturelle au henné.</li>
-								<li>Restructuration et mapping sourcils.</li>
-								<li>Réhaussement de cils et teinture.</li>
-								<li>Extensions de cils éffet naturel.</li>
-							</ul>
-							<h2 class="page-title centertxt ">
-									Tarifs
-								</h2>
-							<p class="page-text">Les tarifs varient de 30€ à 90€ et sont determinés lors du premier
-								contact téléphonique en fonction de la prestation choisie, sa durée et sa localisation.
-							</p>
-							<br>
-							<br>
-							<p class="page-text centertxt">
-								<b>Bien qu'ayant un effet totalement bénéfique, les massages proposés ne sont ni
-									thérapeutiques, ni à caractère sexuel et ne s'apparentent pas à de la kinésithérapie
-									mais bien à de la relaxation et de la détente.</b>
-							</p>
-							<br>
-							<br>
-						</div>
-					</div>
-				</main>
-			</div>
-			<footer class="footer">
-				<!--<a href="javascript:void(0);" class="default">Mentions légales</a>
+              </div>
+              <div class="holder">
+                <img src="images/bandeau2.jpg">
+              </div>
+              <div class="content-top">
+                <h1 class="page-title centertxt decoration">Informations pratiques</h1>
+                <p class="page-text centertxt">Mes prestations de massage s’adressent aux femmes et aux hommes. </p>
+                <h2 class="page-title centertxt "> Prestations massage </h2>
+                <ul class="formation">
+                  <li>Massage dos (30 min)</li>
+                  <li>Massage dos / cuir chevelu /pieds (30 min)</li>
+                  <li>Massage relaxant et enveloppant (californien) 1H / 1H30</li>
+                  <li>Massage énergisant ayurvédique (indien) 1H</li>
+                  <li>Massage voyage en Polynésie (lomi-lomi) 1H / 1H30</li>
+                  <li>Massage Femmes enceintes 1 H / 1H30</li>
+                  <li>Massage Pierres chaudes 1 H / 1 H30</li>
+                  <li>Formule Gommage corps + massage 1 H + réhydratation de la peau</li>
+                  <li>Massage en duo possible sur demande</li>
+                </ul>
+                <h2 class="page-title centertxt "> Prestations beauté </h2>
+                <ul class="formation">
+                  <li>Coloration sourcils naturelle au henné.</li>
+                  <li>Restructuration et mapping sourcils.</li>
+                  <li>Réhaussement de cils et teinture.</li>
+                  <li>Extensions de cils éffet naturel.</li>
+                </ul>
+                <h2 class="page-title centertxt "> Tarifs </h2>
+                <p class="page-text">Les tarifs varient de 30€ à 90€ et sont determinés lors du premier contact téléphonique en fonction de la prestation choisie, sa durée et sa localisation. </p>
+                <br>
+                <br>
+                <p class="page-text centertxt">
+                  <b>Bien qu'ayant un effet totalement bénéfique, les massages proposés ne sont ni thérapeutiques, ni à caractère sexuel et ne s'apparentent pas à de la kinésithérapie mais bien à de la relaxation et de la détente.</b>
+                </p>
+                <br>
+                <br>
+              </div>
+            </div>
+          </main>
+        </div>
+        <footer class="footer">
+          <!--<a href="javascript:void(0);" class="default">Mentions légales</a>
                 | -->© 2021 Mille et une détentes
-			</footer>
-		</div>
-	</div>
-	<script src="./js/nav.js"></script>
-	<script src="./js/amplitude.min.js"></script>
-	<script>
-
-		Amplitude.init({
-			"songs": [
-				{
-					"url": "./audio/audio.mp3",
-				}
-			],
-			callbacks: {
-				timeupdate: function () {
-					//let time = 0;
-					//  console.log(Amplitude.getSongPlayedPercentage());
-
-
-
-					let time = Math.round(Amplitude.getSongDuration() - Amplitude.getSongPlayedSeconds());
-					let minutes = Math.floor(time / 60);
-					let seconds = time - minutes * 60;
-
-					if (time !== time) {
-						document.getElementById('time').innerHTML = 'Écouter ma présentation: -1:02 min';
-					}
-					else {
-						//  document.getElementById('progress').innerHTML = Math.round( Amplitude.getSongPlayedPercentage() ) + '%';
-						document.getElementById('time').innerHTML = 'Écouter ma présentation: -' + minutes + ':' + String(seconds).padStart(2, '0') + ' min';
-						const div = document.querySelector('#fill');
-						div.style.width = Amplitude.getSongPlayedPercentage() + '%';
-						//  document.getElementsById('progressbar').className.setAttribute('width', Math.round( Amplitude.getSongPlayedPercentage() ) + '%');
-
-
-					}
-				}
-				,
-				ended: function () {
-					document.querySelector('#fill').style.width = '0%';
-				},
-				debug: true
-			}
-		});
-                // document.getElementById('progress').innerHTML = '0%  -' + Math.floor(Amplitude.getSongDuration() / 60) ;
-
-                // Amplitude.setDebug( true );
-	</script>
-</body>
-
+        </footer>
+      </div>
+    </div>
+    <script src="./js/nav.js"></script>
+    <script src="./js/amplitude.min.js"></script>
+    <script src="./js/player.js"></script>
+  </body>
 </html>
