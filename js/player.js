@@ -28,6 +28,9 @@ Amplitude.init({
 		},
 		loadeddata: function () {
 			document.getElementById('time').innerHTML = testfunc();
+		},
+		initialized: function () {
+			document.getElementById('time').innerHTML = testfunc();
 		}
 	},
 	debug: false
