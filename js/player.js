@@ -1,6 +1,6 @@
 let defaulttext = 'Écouter ma présentation: -0:10 min';
 
-function testfunc() {
+function dispDuration() {
 	let time = Math.round(Amplitude.getSongDuration() - Amplitude.getSongPlayedSeconds());
 	//test si time est un nombre
 	if (time !== time) {
@@ -19,8 +19,7 @@ Amplitude.init({
 	],
 	callbacks: {
 		timeupdate: function () {
-			//console.log(testfunc());
-			document.getElementById('time').innerHTML = testfunc();
+			document.getElementById('time').innerHTML = dispDuration();
 			const div = document.querySelector('#fill');
 			div.style.width = Amplitude.getSongPlayedPercentage() + '%';
 			//document.querySelector('#player').style.background = 'white';
@@ -29,11 +28,8 @@ Amplitude.init({
 			document.querySelector('#fill').style.width = '0%';
 			document.getElementById('time').innerHTML = defaulttext;
 		},
-		// loadeddata: function () {
-		// 	document.getElementById('time').innerHTML = testfunc();
-		// },
 		initialized: function () {
-			document.getElementById('time').innerHTML = testfunc();
+			document.getElementById('time').innerHTML = dispDuration();
 		}
 	},
 	debug: false
