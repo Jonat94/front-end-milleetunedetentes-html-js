@@ -22,6 +22,7 @@ Amplitude.init({
 			document.getElementById('time').innerHTML = testfunc();
 			const div = document.querySelector('#fill');
 			div.style.width = Amplitude.getSongPlayedPercentage() + '%';
+			//document.querySelector('#player').style.background = 'white';
 		},
 		ended: function () {
 			document.querySelector('#fill').style.width = '0%';

@@ -49,6 +49,7 @@ div#player{
   padding-left: 10px;
   text-align: left;
 }
+
 div#player:hover{
   background-color:rgb(237, 219, 218);
 }
