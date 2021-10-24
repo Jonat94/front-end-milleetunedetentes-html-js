@@ -322,7 +322,7 @@ b{
     nav ul{
         padding-inline-start: 0px;
         width: 100%;
-        min-width:350px;
+        /* min-width: 325px; */
         background-color: rgb(230, 225, 225,0.65);
         margin: 0px;
         padding-top: 10px;
@@ -372,11 +372,11 @@ b{
         padding-right: 10px;
    }
     h1.home{
-        font-size: 62px;
+        font-size: 55px;
         margin-top: 27px;
    }
     h2.home{
-        font-size: 13px;
+        font-size: 11px;
         margin: 16px 0px -6px 0px;
         font-weight: 1;
         letter-spacing: 1px;
@@ -389,7 +389,7 @@ b{
         margin-top: 25px;
    }
     .blochome-baseline {
-        font-size: 14px;
+        font-size: 12px;
    }
     .conteneur-player{
         margin-top: 9px;
