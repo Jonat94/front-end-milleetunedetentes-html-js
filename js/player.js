@@ -28,6 +28,10 @@ Amplitude.init({
 			document.querySelector('#fill').style.width = '0%';
 			document.getElementById('time').innerHTML = defaulttext;
 		},
+		stop: function () {
+			document.querySelector('#fill').style.width = '0%';
+			document.getElementById('time').innerHTML = defaulttext;
+		},
 		initialized: function () {
 			document.getElementById('time').innerHTML = dispDuration();
 		}
