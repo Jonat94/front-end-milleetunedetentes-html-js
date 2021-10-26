@@ -24,6 +24,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon/favicon-16x16.png">
     <link type="text/css" rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" type="text/css" href="./css/player.css" />
+
+    
   </head>
   <body>
     <div class="maincontener">
@@ -181,5 +183,17 @@
     <script src="./js/nav.js"></script>
     <script src="./js/amplitude.min.js"></script>
     <script src="./js/player.js"></script>
+    <script>
+        const queryString = window.location.search;
+        //console.log(queryString);
+        const urlParams = new URLSearchParams(queryString);
+        const page = urlParams.get('p')
+        //console.log(page);
+        if(page == '1')
+          openPropos();
+          else if(page == '2')
+          openCabinet();
+
+      </script>
   </body>
 </html>
