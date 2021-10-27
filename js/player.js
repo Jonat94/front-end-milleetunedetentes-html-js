@@ -1,4 +1,4 @@
-let defaulttext = 'Écouter ma présentation: -0:10 min';
+let defaulttext = 'Écouter ma présentation: -1:09 min';
 
 function dispDuration() {
 	let time = Math.round(Amplitude.getSongDuration() - Amplitude.getSongPlayedSeconds());
