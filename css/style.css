@@ -132,7 +132,7 @@ h1.home{
     line-height: 20px;
     margin: 35px 0px 0px 0px;
 }
-h2.home{
+h1.home-sub{
     font-size: 13px;
     margin: 17px 0px -6px 0px;
     letter-spacing: 1px;
@@ -212,7 +212,7 @@ h1.page-title{
     margin-top: 29px;
     margin-bottom: 28px;
 }
-h2.page-title{
+h1.page-title-sub{
     font-family: "Baskerville bold";
     font-size: 14px;
     margin-top: 30px;
@@ -375,7 +375,7 @@ b{
         font-size: 55px;
         margin-top: 27px;
    }
-    h2.home{
+    h1.homesub{
         font-size: 11px;
         margin: 16px 0px -6px 0px;
         font-weight: 1;
