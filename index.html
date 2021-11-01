@@ -1,7 +1,7 @@
 <!DOCTYPE HTML>
 <html lang="fr">
   <head>
-    <title>Mille et une détentes</title>
+    <title>mon parcours de masseuse à domicile</title>
     <meta charset="utf-8">
     <meta name="robots" content="index, follow">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,7 +17,7 @@
     <meta name="twitter:description" content="Mon engagement ? Faire de votre détente ma principale satisfaction." />
     <meta name="twitter:url" content="http://www.milleetunedetentes.fr">
     <meta name="twitter:image" content="http://www.milleetunedetentes.fr/images/og-image.jpg">
-    <link rel=”canonical” href=”http://www.milleetunedetentes.fr/index.html” />
+    <link rel=”canonical” href=”http://www.milleetunedetentes.fr/masseuse-experience.html” />
     <link rel="icon" type="image/png" sizes="192x192" href="./images/favicon/android-icon-192x192.png">
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="96x96" href="./images/favicon/favicon-96x96.png">
@@ -34,13 +34,13 @@
           <nav class="centertxt">
             <ul>
               <li>
-                <a href="javascript:void(0);" onclick="closeContent();" class="navlink">Accueil</a>
+                <a href="index.html" class="navlink">Accueil</a>
               </li>
               <li>
-                <a href="javascript:void(0);" onclick="openPropos();" class="navlink">À mon propos...</a>
+                <a href="masseuse-experience.html" class="navlink">À mon propos...</a>
               </li>
               <li>
-                <a href="javascript:void(0);" onclick="openCabinet();" class="navlink">Informations pratiques</a>
+                <a href="prestation-massage-domicile.html" class="navlink">Informations pratiques</a>
               </li>
             </ul>
           </nav>
@@ -180,20 +180,8 @@
         </footer>
       </div>
     </div>
-    <script src="./js/nav.js"></script>
     <script src="./js/amplitude.min.js"></script>
     <script src="./js/player.js"></script>
-    <script>
-        const queryString = window.location.search;
-        //console.log(queryString);
-        const urlParams = new URLSearchParams(queryString);
-        const page = urlParams.get('p')
-        //console.log(page);
-        if(page == '1')
-          openPropos();
-          else if(page == '2')
-          openCabinet();
-
-      </script>
+    
   </body>
 </html>
