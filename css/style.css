@@ -36,6 +36,7 @@ html,body {
     align-items: center;
     height: 100%;
     width: 100%;
+    min-width: 364px;
 }
 .bg-image {
     width: 1180px;
@@ -130,11 +131,11 @@ h1.home{
     font-family: "bickham-script-pro-3";
     font-size: 70px;
     line-height: 20px;
-    margin: 37px 0px 0px 0px;
+    margin: 35px 0px 0px 0px;
 }
 h1.home-sub{
     font-size: 13px;
-    margin: 19px 0px -6px 0px;
+    margin: 17px 0px -6px 0px;
     letter-spacing: 1px;
     line-height: 1.7;
     white-space: nowrap;
@@ -146,11 +147,36 @@ h1.home-sub{
     letter-spacing: 1px;
     margin-bottom: 1px;
 }
+
+
+.blochome-contact{
+    font-family: "Baskerville regular";
+    /* font-size: 10px; */
+    line-height: 1.6;
+    /* letter-spacing: 1px; */
+    /* margin-bottom: 1px; */
+    margin-top: 20px;
+    /* background-color: rgb(237, 219, 218,0.65); */
+    border-radius: 6px;
+    width:200px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #1a1818;
+}
 .contact-txt{
+    font-size: 12px;
+    margin-top: 0px;
+    margin-bottom: -1px;
+    line-height: 1.6;
+}
+
+.location-txt{
     font-size: 10px;
     margin-top: 10px;
     margin-bottom: -2px;
-    line-height: 1.6;
+    line-height: 1.7;
+    font-family: "Baskerville regular";
+    
 }
 .footer{
     padding-top: 5px;
@@ -159,7 +185,7 @@ h1.home-sub{
     font-size: 11px;
     background-color: #eadcde;
 }
-.blochome-contact{
+.blochome-location{
     width:77%;
     margin-left: auto;
     margin-right: auto;
@@ -169,14 +195,14 @@ h1.home-sub{
     border-radius: 6px;
     justify-content: space-evenly;
 }
-.contact-card{
+.location-card{
     margin-top: 0px;
     margin-bottom: 10px;
     width:50%;
 }
-.contact-divider {
+.location-divider {
     border-left: 2px solid rgba(176, 165, 161);
-    height: 67px;
+    height: 71px;
     margin-top: 11px;
 }
 img.insta{
@@ -184,14 +210,15 @@ img.insta{
     margin: 6px;
 }
 .social{
-    /* margin-top: 7px; */
+    margin-top: -4px;
     margin-right: 10px;
-    margin-bottom: 10px;
+    /* margin-bottom: 10px; */
+    
 }
 img.homemain {
     vertical-align:middle;
-    margin-top:21px;
-    margin-bottom: 16px;
+    margin-top:25px;
+    margin-bottom: 17px;
     /* width:166px; */
 }
 .topbar{
@@ -298,7 +325,7 @@ b{
     background-repeat: no-repeat;
     background-position: center;
     display: inline-block;
-    opacity: 0.14;
+    opacity: 0.2;
 }
 .decoration::after{
     content: '';
@@ -309,7 +336,7 @@ b{
     background-repeat: no-repeat;
     background-position: center;
     display: inline-block;
-    opacity: 0.14;
+    opacity: 0.2;
 }
 @media screen and (max-width:1180px) {
     .maincontener {
@@ -338,8 +365,8 @@ b{
    }
     img.homemain {
         width:150px;
-        margin-bottom: 19px;
-        margin-top: 27px;
+        margin-bottom: 15px;
+        margin-top: 20px;
    }
     .visible{
         top:47px;
@@ -349,9 +376,16 @@ b{
     .blocpage{
         height:609px;
    }
-    .blochome-contact{
-        width: 84%;
+    .blochome-location{
+        width: 77%;
    }
+
+
+   .blochome-contact{
+
+    margin-top: 2px;
+    
+}
 }
 @media screen and (max-width:530px) {
     .blocpage{
@@ -362,6 +396,9 @@ b{
         line-height: 29px;
         margin-top: 17px;
    }
+   .location-txt{
+    font-size: 9px;
+       }
 }
 @media screen and (max-width:471px) {
     .visible{
